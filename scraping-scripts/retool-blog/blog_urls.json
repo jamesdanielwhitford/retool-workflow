@@ -1,0 +1,962 @@
+{
+  "prompting-best-practices": {
+    "url": "https://retool.com/blog/prompting-best-practices",
+    "date": "2025-10-14"
+  },
+  "how-to-build-a-calendar-concierge-agent": {
+    "url": "https://retool.com/blog/how-to-build-a-calendar-concierge-agent",
+    "date": "2025-11-19"
+  },
+  "winter-2025-ai-build-week-insights": {
+    "url": "https://retool.com/blog/winter-2025-ai-build-week-insights",
+    "date": "2025-11-21"
+  },
+  "build-a-mongodb-gui-in-minutes": {
+    "url": "https://retool.com/blog/build-a-mongodb-gui-in-minutes",
+    "date": "2021-08-07"
+  },
+  "build-a-dynamodb-gui": {
+    "url": "https://retool.com/blog/build-a-dynamodb-gui",
+    "date": "2021-11-05"
+  },
+  "how-to-build-a-custom-pagination-component-in-react": {
+    "url": "https://retool.com/blog/how-to-build-a-custom-pagination-component-in-react",
+    "date": "2023-10-27"
+  },
+  "building-a-react-slider": {
+    "url": "https://retool.com/blog/building-a-react-slider",
+    "date": "2022-05-12"
+  },
+  "build-document-workflow-automation-with-revv-retool": {
+    "url": "https://retool.com/blog/build-document-workflow-automation-with-revv-retool",
+    "date": "2021-07-19"
+  },
+  "how-to-build-an-embedding-search-tool-for-github": {
+    "url": "https://retool.com/blog/how-to-build-an-embedding-search-tool-for-github",
+    "date": "2023-11-13"
+  },
+  "how-to-rally-technical-teams-to-build-tooling-for-non-technical-teammates": {
+    "url": "https://retool.com/blog/how-to-rally-technical-teams-to-build-tooling-for-non-technical-teammates",
+    "date": "2023-06-09"
+  },
+  "stripe-retool-crafting-your-custom-card-management-dashboard-part-1": {
+    "url": "https://retool.com/blog/stripe-retool-crafting-your-custom-card-management-dashboard-part-1",
+    "date": "2023-06-05"
+  },
+  "stripe-retool-crafting-your-custom-card-management-dashboard-part-2": {
+    "url": "https://retool.com/blog/stripe-retool-crafting-your-custom-card-management-dashboard-part-2",
+    "date": "2023-06-05"
+  },
+  "how-doorstead-doubled-developer-velocity-with-retool": {
+    "url": "https://retool.com/blog/how-doorstead-doubled-developer-velocity-with-retool",
+    "date": "2023-05-22"
+  },
+  "how-greenly-improved-time-to-deployment-for-internal-and-customer-facing-apps": {
+    "url": "https://retool.com/blog/how-greenly-improved-time-to-deployment-for-internal-and-customer-facing-apps",
+    "date": "2023-05-16"
+  },
+  "designing-a-ui-for-tree-data": {
+    "url": "https://retool.com/blog/designing-a-ui-for-tree-data",
+    "date": "2022-11-17"
+  },
+  "top-redis-guis": {
+    "url": "https://retool.com/blog/top-redis-guis",
+    "date": "2022-11-15"
+  },
+  "getting-started-with-stored-procedures-in-postgresql": {
+    "url": "https://retool.com/blog/getting-started-with-stored-procedures-in-postgresql",
+    "date": "2022-10-28"
+  },
+  "best-practices-for-building-crud-endpoints": {
+    "url": "https://retool.com/blog/best-practices-for-building-crud-endpoints",
+    "date": "2022-04-29"
+  },
+  "supabase-tutorial-admin-panel": {
+    "url": "https://retool.com/blog/supabase-tutorial-admin-panel",
+    "date": "2022-02-17"
+  },
+  "crud-with-cloud-firestore-using-the-nodejs-sdk": {
+    "url": "https://retool.com/blog/crud-with-cloud-firestore-using-the-nodejs-sdk",
+    "date": "2020-09-10"
+  },
+  "build-an-admin-panel-for-a-mysql-database-in-planetscale": {
+    "url": "https://retool.com/blog/build-an-admin-panel-for-a-mysql-database-in-planetscale",
+    "date": "2023-05-05"
+  },
+  "what-is-sql-structured-query-language": {
+    "url": "https://retool.com/blog/what-is-sql-structured-query-language",
+    "date": "2023-05-01"
+  },
+  "the-react-lifecycle-methods-and-hooks-explained": {
+    "url": "https://retool.com/blog/the-react-lifecycle-methods-and-hooks-explained",
+    "date": "2022-03-04"
+  },
+  "building-an-sql-server-admin-panel-in-retool": {
+    "url": "https://retool.com/blog/building-an-sql-server-admin-panel-in-retool",
+    "date": "2023-03-01"
+  },
+  "build-a-checkbox-component-in-vue": {
+    "url": "https://retool.com/blog/build-a-checkbox-component-in-vue",
+    "date": "2022-06-06"
+  },
+  "react-lazy-loading-and-performance": {
+    "url": "https://retool.com/blog/react-lazy-loading-and-performance",
+    "date": "2022-03-14"
+  },
+  "top-5-mysql-gui-tools": {
+    "url": "https://retool.com/blog/top-5-mysql-gui-tools",
+    "date": "2021-10-21"
+  },
+  "react-component-libraries": {
+    "url": "https://retool.com/blog/react-component-libraries",
+    "date": "2021-05-27"
+  },
+  "building-an-admin-panel-for-your-data-warehouse-in-retool": {
+    "url": "https://retool.com/blog/building-an-admin-panel-for-your-data-warehouse-in-retool",
+    "date": "2023-02-18"
+  },
+  "react-native-datepicker-libraries": {
+    "url": "https://retool.com/blog/react-native-datepicker-libraries",
+    "date": "2021-06-07"
+  },
+  "the-best-mongodb-guis": {
+    "url": "https://retool.com/blog/the-best-mongodb-guis",
+    "date": "2020-06-09"
+  },
+  "learn-to-build-a-react-checkbox": {
+    "url": "https://retool.com/blog/learn-to-build-a-react-checkbox",
+    "date": "2023-12-20"
+  },
+  "best-postgresql-guis-in-2020": {
+    "url": "https://retool.com/blog/best-postgresql-guis-in-2020",
+    "date": "2020-03-30"
+  },
+  "how-co-create-increased-iteration": {
+    "url": "https://retool.com/blog/how-co-create-increased-iteration",
+    "date": "2023-08-22"
+  },
+  "what-is-graphql": {
+    "url": "https://retool.com/blog/what-is-graphql",
+    "date": "2023-05-12"
+  },
+  "react-autocomplete-libraries": {
+    "url": "https://retool.com/blog/react-autocomplete-libraries",
+    "date": "2021-06-07"
+  },
+  "choosing-a-react-form-library": {
+    "url": "https://retool.com/blog/choosing-a-react-form-library",
+    "date": "2021-04-28"
+  },
+  "react-or-retool": {
+    "url": "https://retool.com/blog/react-or-retool",
+    "date": "2023-04-12"
+  },
+  "how-to-use-react-datepicker-to-build-better-internal-apps": {
+    "url": "https://retool.com/blog/how-to-use-react-datepicker-to-build-better-internal-apps",
+    "date": "2020-08-04"
+  },
+  "building-a-react-table-component": {
+    "url": "https://retool.com/blog/building-a-react-table-component",
+    "date": "2020-07-27"
+  },
+  "your-guide-to-crud-in-firebase-realtimedb-with-rest-api": {
+    "url": "https://retool.com/blog/your-guide-to-crud-in-firebase-realtimedb-with-rest-api",
+    "date": "2020-09-02"
+  },
+  "best-laravel-admin-panels": {
+    "url": "https://retool.com/blog/best-laravel-admin-panels",
+    "date": "2021-12-17"
+  },
+  "react-versus-vue-comparison": {
+    "url": "https://retool.com/blog/react-versus-vue-comparison",
+    "date": "2023-10-05"
+  },
+  "building-a-file-uploader-app-with-digital-ocean-spaces": {
+    "url": "https://retool.com/blog/building-a-file-uploader-app-with-digital-ocean-spaces",
+    "date": "2021-04-19"
+  },
+  "hermes-react-native-same-league-swift-kotlin": {
+    "url": "https://retool.com/blog/hermes-react-native-same-league-swift-kotlin",
+    "date": "2023-04-25"
+  },
+  "best-elasticsearch-guis": {
+    "url": "https://retool.com/blog/best-elasticsearch-guis",
+    "date": "2023-10-31"
+  },
+  "engineering-managers-guide-to-ai-security": {
+    "url": "https://retool.com/blog/engineering-managers-guide-to-ai-security",
+    "date": "2023-08-08"
+  },
+  "how-to-build-a-react-form-component": {
+    "url": "https://retool.com/blog/how-to-build-a-react-form-component",
+    "date": "2020-08-13"
+  },
+  "best-practices-for-building-with-llms-ai": {
+    "url": "https://retool.com/blog/best-practices-for-building-with-llms-ai",
+    "date": "2023-07-18"
+  },
+  "hooks-and-state-102-the-dependency-array-in-useeffect": {
+    "url": "https://retool.com/blog/hooks-and-state-102-the-dependency-array-in-useeffect",
+    "date": "2022-07-20"
+  },
+  "isolation-levels-and-locking-in-relational-databases": {
+    "url": "https://retool.com/blog/isolation-levels-and-locking-in-relational-databases",
+    "date": "2020-03-17"
+  },
+  "building-a-redis-admin-panel-in-retool": {
+    "url": "https://retool.com/blog/building-a-redis-admin-panel-in-retool",
+    "date": "2023-02-17"
+  },
+  "how-to-build-a-react-switch": {
+    "url": "https://retool.com/blog/how-to-build-a-react-switch",
+    "date": "2023-11-13"
+  },
+  "expo-cli-vs-react-native-cli": {
+    "url": "https://retool.com/blog/expo-cli-vs-react-native-cli",
+    "date": "2023-02-16"
+  },
+  "react-versus-angular": {
+    "url": "https://retool.com/blog/react-versus-angular",
+    "date": "2023-09-05"
+  },
+  "when-why-and-how-to-upgrade-spreadsheets-to-postgresql": {
+    "url": "https://retool.com/blog/when-why-and-how-to-upgrade-spreadsheets-to-postgresql",
+    "date": "2023-04-28"
+  },
+  "react-markdown-component-the-easy-way-to-create-rich-text": {
+    "url": "https://retool.com/blog/react-markdown-component-the-easy-way-to-create-rich-text",
+    "date": "2022-02-19"
+  },
+  "retool-archilogic-how-to-integrate-floor-plan-information": {
+    "url": "https://retool.com/blog/retool-archilogic-how-to-integrate-floor-plan-information",
+    "date": "2023-03-27"
+  },
+  "formatting-and-dealing-with-dates-in-sql": {
+    "url": "https://retool.com/blog/formatting-and-dealing-with-dates-in-sql",
+    "date": "2020-01-21"
+  },
+  "whats-an-acid-compliant-database": {
+    "url": "https://retool.com/blog/whats-an-acid-compliant-database",
+    "date": "2020-01-21"
+  },
+  "building-a-file-picker-component-in-react": {
+    "url": "https://retool.com/blog/building-a-file-picker-component-in-react",
+    "date": "2022-06-21"
+  },
+  "the-top-animation-libraries-for-react-in-2023": {
+    "url": "https://retool.com/blog/the-top-animation-libraries-for-react-in-2023",
+    "date": "2023-09-21"
+  },
+  "building-a-custom-amazon-ec2-instance-admin-panel-for-devops-with-retool": {
+    "url": "https://retool.com/blog/building-a-custom-amazon-ec2-instance-admin-panel-for-devops-with-retool",
+    "date": "2023-02-27"
+  },
+  "building-an-admin-console-in-react-admin": {
+    "url": "https://retool.com/blog/building-an-admin-console-in-react-admin",
+    "date": "2020-03-31"
+  },
+  "how-to-make-your-react-native-apps-work-on-the-web": {
+    "url": "https://retool.com/blog/how-to-make-your-react-native-apps-work-on-the-web",
+    "date": "2022-08-29"
+  },
+  "top-sql-guis-for-your-data-warehouse-snowflake-bigquery-redshift": {
+    "url": "https://retool.com/blog/top-sql-guis-for-your-data-warehouse-snowflake-bigquery-redshift",
+    "date": "2022-11-21"
+  },
+  "how-to-work-with-auto-incrementing-ids-in-sql": {
+    "url": "https://retool.com/blog/how-to-work-with-auto-incrementing-ids-in-sql",
+    "date": "2020-07-08"
+  },
+  "react-map-library": {
+    "url": "https://retool.com/blog/react-map-library",
+    "date": "2021-06-17"
+  },
+  "crud-operations-sql": {
+    "url": "https://retool.com/blog/crud-operations-sql",
+    "date": "2023-03-21"
+  },
+  "popular-templates-internal-tools": {
+    "url": "https://retool.com/blog/popular-templates-internal-tools",
+    "date": "2023-07-10"
+  },
+  "retool-developer-day-august-23": {
+    "url": "https://retool.com/blog/retool-developer-day-august-23",
+    "date": "2023-08-10"
+  },
+  "top-customer-support-workflow-templates": {
+    "url": "https://retool.com/blog/top-customer-support-workflow-templates",
+    "date": "2023-05-24"
+  },
+  "ecoping-customer-story": {
+    "url": "https://retool.com/blog/ecoping-customer-story",
+    "date": "2023-09-27"
+  },
+  "how-to-create-a-time-picker-in-react": {
+    "url": "https://retool.com/blog/how-to-create-a-time-picker-in-react",
+    "date": "2022-04-22"
+  },
+  "building-a-winning-hackathon-project-in-retool": {
+    "url": "https://retool.com/blog/building-a-winning-hackathon-project-in-retool",
+    "date": "2022-12-08"
+  },
+  "building-a-react-navbar": {
+    "url": "https://retool.com/blog/building-a-react-navbar",
+    "date": "2022-03-18"
+  },
+  "12-days-of-retool-seven-big-fish-swimming": {
+    "url": "https://retool.com/blog/12-days-of-retool-seven-big-fish-swimming",
+    "date": "2022-12-15"
+  },
+  "retool-square-tutorial": {
+    "url": "https://retool.com/blog/retool-square-tutorial",
+    "date": "2023-05-04"
+  },
+  "12-days-of-retool-a-parser-for-an-abstract-syntax-tree": {
+    "url": "https://retool.com/blog/12-days-of-retool-a-parser-for-an-abstract-syntax-tree",
+    "date": "2022-12-06"
+  },
+  "building-data-insights-brick-by-brick-with-retool-workflows": {
+    "url": "https://retool.com/blog/building-data-insights-brick-by-brick-with-retool-workflows",
+    "date": "2023-04-27"
+  },
+  "retool-census-data-on-demand-app": {
+    "url": "https://retool.com/blog/retool-census-data-on-demand-app",
+    "date": "2023-03-16"
+  },
+  "12-days-of-retool-nine-star-wars-movies": {
+    "url": "https://retool.com/blog/12-days-of-retool-nine-star-wars-movies",
+    "date": "2022-12-19"
+  },
+  "google-sheets": {
+    "url": "https://retool.com/blog/google-sheets",
+    "date": "2018-09-11"
+  },
+  "12-days-of-retool-five-sidebar-wins": {
+    "url": "https://retool.com/blog/12-days-of-retool-five-sidebar-wins",
+    "date": "2022-12-13"
+  },
+  "12-days-of-retool-six-commands-in-a-palette": {
+    "url": "https://retool.com/blog/12-days-of-retool-six-commands-in-a-palette",
+    "date": "2022-12-13"
+  },
+  "12-days-of-retool-four-crud-operations": {
+    "url": "https://retool.com/blog/12-days-of-retool-four-crud-operations",
+    "date": "2022-12-12"
+  },
+  "filtering-data-in-react-filter-map-and-for-loops": {
+    "url": "https://retool.com/blog/filtering-data-in-react-filter-map-and-for-loops",
+    "date": "2022-04-11"
+  },
+  "12-days-of-retool-two-tuple-hacks": {
+    "url": "https://retool.com/blog/12-days-of-retool-two-tuple-hacks",
+    "date": "2022-12-07"
+  },
+  "using-the-chatgpt-and-dall-e-api-to-write-ai-poetry": {
+    "url": "https://retool.com/blog/using-the-chatgpt-and-dall-e-api-to-write-ai-poetry",
+    "date": "2022-12-22"
+  },
+  "visualize-csv-data-and-build-a-dashboard-to-track-your-amazon-spending": {
+    "url": "https://retool.com/blog/visualize-csv-data-and-build-a-dashboard-to-track-your-amazon-spending",
+    "date": "2023-01-30"
+  },
+  "understanding-the-evolving-value-of-ai-in-engineering": {
+    "url": "https://retool.com/blog/understanding-the-evolving-value-of-ai-in-engineering",
+    "date": "2023-07-20"
+  },
+  "12-days-of-retool-eleven-best-football-world-cup-games": {
+    "url": "https://retool.com/blog/12-days-of-retool-eleven-best-football-world-cup-games",
+    "date": "2022-12-21"
+  },
+  "enterprise-search": {
+    "url": "https://retool.com/blog/enterprise-search",
+    "date": "2023-06-20"
+  },
+  "creating-apps-from-spreadsheet-models-using-retool-and-optalitix-models": {
+    "url": "https://retool.com/blog/creating-apps-from-spreadsheet-models-using-retool-and-optalitix-models",
+    "date": "2022-11-18"
+  },
+  "building-a-customer-support-escalation-workflow": {
+    "url": "https://retool.com/blog/building-a-customer-support-escalation-workflow",
+    "date": "2023-11-14"
+  },
+  "12-days-of-retool-eight-bits-of-gaming": {
+    "url": "https://retool.com/blog/12-days-of-retool-eight-bits-of-gaming",
+    "date": "2022-12-14"
+  },
+  "retool-and-firebase": {
+    "url": "https://retool.com/blog/retool-and-firebase",
+    "date": "2018-12-01"
+  },
+  "building-an-ai-regex-editor-with-retool-openai-and-codemirror": {
+    "url": "https://retool.com/blog/building-an-ai-regex-editor-with-retool-openai-and-codemirror",
+    "date": "2023-03-02"
+  },
+  "12-days-of-retool-three-equal-signs": {
+    "url": "https://retool.com/blog/12-days-of-retool-three-equal-signs",
+    "date": "2022-12-08"
+  },
+  "12-days-of-retool-ten-retool-videos": {
+    "url": "https://retool.com/blog/12-days-of-retool-ten-retool-videos",
+    "date": "2022-12-20"
+  },
+  "retool-for-critical-sales-processes": {
+    "url": "https://retool.com/blog/retool-for-critical-sales-processes",
+    "date": "2022-08-29"
+  },
+  "sharechat-customer-story": {
+    "url": "https://retool.com/blog/sharechat-customer-story",
+    "date": "2022-09-21"
+  },
+  "what-makes-a-great-component-library": {
+    "url": "https://retool.com/blog/what-makes-a-great-component-library",
+    "date": "2022-03-25"
+  },
+  "retool-customer-success-dashboard": {
+    "url": "https://retool.com/blog/retool-customer-success-dashboard",
+    "date": "2021-11-22"
+  },
+  "pepper-content-customer-story": {
+    "url": "https://retool.com/blog/pepper-content-customer-story",
+    "date": "2021-11-12"
+  },
+  "the-power-mba-customer-story": {
+    "url": "https://retool.com/blog/the-power-mba-customer-story",
+    "date": "2021-10-15"
+  },
+  "what-makes-a-great-admin-portal": {
+    "url": "https://retool.com/blog/what-makes-a-great-admin-portal",
+    "date": "2021-11-24"
+  },
+  "aed-locator-customer-story": {
+    "url": "https://retool.com/blog/aed-locator-customer-story",
+    "date": "2021-11-16"
+  },
+  "import-csv-files-into-a-firestore-db-firebase": {
+    "url": "https://retool.com/blog/import-csv-files-into-a-firestore-db-firebase",
+    "date": "2021-11-01"
+  },
+  "lbb-customer-story": {
+    "url": "https://retool.com/blog/lbb-customer-story",
+    "date": "2021-10-26"
+  },
+  "on-prem-vs-cloud": {
+    "url": "https://retool.com/blog/on-prem-vs-cloud",
+    "date": "2021-06-10"
+  },
+  "wise-customer-story": {
+    "url": "https://retool.com/blog/wise-customer-story",
+    "date": "2022-03-14"
+  },
+  "typescript-control-flow-analysis-best-of": {
+    "url": "https://retool.com/blog/typescript-control-flow-analysis-best-of",
+    "date": "2021-12-02"
+  },
+  "leadgenius-story": {
+    "url": "https://retool.com/blog/leadgenius-story",
+    "date": "2020-10-19"
+  },
+  "crud-with-the-mongodb-node-js-sdk": {
+    "url": "https://retool.com/blog/crud-with-the-mongodb-node-js-sdk",
+    "date": "2022-05-06"
+  },
+  "the-best-vue-admin-dashboard-templates-2022": {
+    "url": "https://retool.com/blog/the-best-vue-admin-dashboard-templates-2022",
+    "date": "2022-07-21"
+  },
+  "building-a-retool-app-thats-connected-to-hubspot": {
+    "url": "https://retool.com/blog/building-a-retool-app-thats-connected-to-hubspot",
+    "date": "2022-10-11"
+  },
+  "how-to-build-a-firebase-admin-panei-in-4-steps": {
+    "url": "https://retool.com/blog/how-to-build-a-firebase-admin-panei-in-4-steps",
+    "date": "2021-10-08"
+  },
+  "prototyping-a-sql-server-front-end-gui": {
+    "url": "https://retool.com/blog/prototyping-a-sql-server-front-end-gui",
+    "date": "2021-12-10"
+  },
+  "solera-health-customer-story": {
+    "url": "https://retool.com/blog/solera-health-customer-story",
+    "date": "2021-07-26"
+  },
+  "react-native-component-library-roundup": {
+    "url": "https://retool.com/blog/react-native-component-library-roundup",
+    "date": "2022-02-26"
+  },
+  "top-react-component-libraries-for-2020": {
+    "url": "https://retool.com/blog/top-react-component-libraries-for-2020",
+    "date": "2020-07-22"
+  },
+  "retool-user-license-app": {
+    "url": "https://retool.com/blog/retool-user-license-app",
+    "date": "2021-06-21"
+  },
+  "when-bi-tools-fall-short-our-own-marketing-dashboards": {
+    "url": "https://retool.com/blog/when-bi-tools-fall-short-our-own-marketing-dashboards",
+    "date": "2021-09-22"
+  },
+  "jetfuel-customer-story": {
+    "url": "https://retool.com/blog/jetfuel-customer-story",
+    "date": "2021-05-25"
+  },
+  "5-fast-growing-startups-that-used-internal-tools-to-enable-speed": {
+    "url": "https://retool.com/blog/5-fast-growing-startups-that-used-internal-tools-to-enable-speed",
+    "date": "2021-05-06"
+  },
+  "how-oddbox-sped-up-customer-support": {
+    "url": "https://retool.com/blog/how-oddbox-sped-up-customer-support",
+    "date": "2021-05-27"
+  },
+  "admin-panel-comparison": {
+    "url": "https://retool.com/blog/admin-panel-comparison",
+    "date": "2018-10-31"
+  },
+  "guide-to-vue-components": {
+    "url": "https://retool.com/blog/guide-to-vue-components",
+    "date": "2022-05-13"
+  },
+  "3-experts-on-building-vs-buying-internal-tools": {
+    "url": "https://retool.com/blog/3-experts-on-building-vs-buying-internal-tools",
+    "date": "2021-04-23"
+  },
+  "earnin-customer-story": {
+    "url": "https://retool.com/blog/earnin-customer-story",
+    "date": "2021-07-11"
+  },
+  "migrating-from-google-sheets-to-postgres": {
+    "url": "https://retool.com/blog/migrating-from-google-sheets-to-postgres",
+    "date": "2022-08-31"
+  },
+  "event-driven-architecture-and-reactive-programming": {
+    "url": "https://retool.com/blog/event-driven-architecture-and-reactive-programming",
+    "date": "2022-01-22"
+  },
+  "archilogic-customer-story": {
+    "url": "https://retool.com/blog/archilogic-customer-story",
+    "date": "2021-10-25"
+  },
+  "how-sentropy-used-internal-apps-to-speed-up-the-sales-process-and-reduce-friction-between-teams": {
+    "url": "https://retool.com/blog/how-sentropy-used-internal-apps-to-speed-up-the-sales-process-and-reduce-friction-between-teams",
+    "date": "2021-05-07"
+  },
+  "using-the-react-native-push-notification-library": {
+    "url": "https://retool.com/blog/using-the-react-native-push-notification-library",
+    "date": "2021-04-13"
+  },
+  "tripplo-customer-story": {
+    "url": "https://retool.com/blog/tripplo-customer-story",
+    "date": "2021-10-22"
+  },
+  "how-bwh-hotel-group-scandinavia-built-tools-for-revenue-services-5x-faster-than-the-competition": {
+    "url": "https://retool.com/blog/how-bwh-hotel-group-scandinavia-built-tools-for-revenue-services-5x-faster-than-the-competition",
+    "date": "2021-03-19"
+  },
+  "how-i-replaced-google-analytics-with-retool-and-tinybird": {
+    "url": "https://retool.com/blog/how-i-replaced-google-analytics-with-retool-and-tinybird",
+    "date": "2022-08-23"
+  },
+  "segment-customer-story": {
+    "url": "https://retool.com/blog/segment-customer-story",
+    "date": "2021-03-19"
+  },
+  "saltpay-customer-story": {
+    "url": "https://retool.com/blog/saltpay-customer-story",
+    "date": "2021-07-11"
+  },
+  "how-i-replaced-google-analytics-with-tinybird-and-retool-part-2": {
+    "url": "https://retool.com/blog/how-i-replaced-google-analytics-with-tinybird-and-retool-part-2",
+    "date": "2022-09-06"
+  },
+  "getaround-customer-story": {
+    "url": "https://retool.com/blog/getaround-customer-story",
+    "date": "2021-10-20"
+  },
+  "how-botkeeper-streamlines-and-automates-internal-information-and-workflows-using-retool": {
+    "url": "https://retool.com/blog/how-botkeeper-streamlines-and-automates-internal-information-and-workflows-using-retool",
+    "date": "2021-03-19"
+  },
+  "build-a-graphql-admin-panel": {
+    "url": "https://retool.com/blog/build-a-graphql-admin-panel",
+    "date": "2021-10-20"
+  },
+  "new-developments-sole-pano-auth0": {
+    "url": "https://retool.com/blog/new-developments-sole-pano-auth0",
+    "date": "2021-03-31"
+  },
+  "pizza-to-the-polls-story": {
+    "url": "https://retool.com/blog/pizza-to-the-polls-story",
+    "date": "2021-01-12"
+  },
+  "new-developments-curtis-cummings-on-deck": {
+    "url": "https://retool.com/blog/new-developments-curtis-cummings-on-deck",
+    "date": "2021-03-19"
+  },
+  "plaid-customer-story": {
+    "url": "https://retool.com/blog/plaid-customer-story",
+    "date": "2021-05-13"
+  },
+  "avo-story": {
+    "url": "https://retool.com/blog/avo-story",
+    "date": "2021-01-14"
+  },
+  "building-an-email-sender-app-with-retool-and-sendgrid": {
+    "url": "https://retool.com/blog/building-an-email-sender-app-with-retool-and-sendgrid",
+    "date": "2021-04-22"
+  },
+  "new-developments-andrew-homeyer-halp": {
+    "url": "https://retool.com/blog/new-developments-andrew-homeyer-halp",
+    "date": "2021-03-01"
+  },
+  "new-developments-soroush-pour-vow": {
+    "url": "https://retool.com/blog/new-developments-soroush-pour-vow",
+    "date": "2021-03-11"
+  },
+  "ramp-story": {
+    "url": "https://retool.com/blog/ramp-story",
+    "date": "2020-11-24"
+  },
+  "retool-sdr-workflow-on-salesforce": {
+    "url": "https://retool.com/blog/retool-sdr-workflow-on-salesforce",
+    "date": "2021-02-09"
+  },
+  "ramp-financial-operations": {
+    "url": "https://retool.com/blog/ramp-financial-operations",
+    "date": "2021-01-29"
+  },
+  "how-3-financial-services-companies-use-internal-tools-to-save-engineering-resources": {
+    "url": "https://retool.com/blog/how-3-financial-services-companies-use-internal-tools-to-save-engineering-resources",
+    "date": "2021-04-28"
+  },
+  "https-retool-com-blog-tool-to-upload-files-to-s3": {
+    "url": "https://retool.com/blog/https-retool-com-blog-tool-to-upload-files-to-s3",
+    "date": "2020-07-16"
+  },
+  "how-assembled-uses-retool-to-build-internal-tools": {
+    "url": "https://retool.com/blog/how-assembled-uses-retool-to-build-internal-tools",
+    "date": "2020-07-13"
+  },
+  "descript-story": {
+    "url": "https://retool.com/blog/descript-story",
+    "date": "2020-10-26"
+  },
+  "neo4j-story": {
+    "url": "https://retool.com/blog/neo4j-story",
+    "date": "2020-10-21"
+  },
+  "how-to-build-great-internal-tools-chad-rosen-twitter-wealthfront": {
+    "url": "https://retool.com/blog/how-to-build-great-internal-tools-chad-rosen-twitter-wealthfront",
+    "date": "2020-02-04"
+  },
+  "new-developments-ken-liu-cockroach-labs": {
+    "url": "https://retool.com/blog/new-developments-ken-liu-cockroach-labs",
+    "date": "2021-04-09"
+  },
+  "how-i-created-a-coding-font-game-with-low-code": {
+    "url": "https://retool.com/blog/how-i-created-a-coding-font-game-with-low-code",
+    "date": "2021-10-28"
+  },
+  "incident-response-tools-stripe": {
+    "url": "https://retool.com/blog/incident-response-tools-stripe",
+    "date": "2022-02-08"
+  },
+  "building-a-listing-approval-tool-in-mongodb": {
+    "url": "https://retool.com/blog/building-a-listing-approval-tool-in-mongodb",
+    "date": "2020-01-21"
+  },
+  "best-google-app-maker-alternatives-2020": {
+    "url": "https://retool.com/blog/best-google-app-maker-alternatives-2020",
+    "date": "2020-04-20"
+  },
+  "the-best-react-native-map-libraries-for-time-strapped-developers": {
+    "url": "https://retool.com/blog/the-best-react-native-map-libraries-for-time-strapped-developers",
+    "date": "2021-04-13"
+  },
+  "building-a-retool-app-thats-connected-to-salesforce": {
+    "url": "https://retool.com/blog/building-a-retool-app-thats-connected-to-salesforce",
+    "date": "2022-09-21"
+  },
+  "building-a-version-controlled-s3-file-uploader-in-retool": {
+    "url": "https://retool.com/blog/building-a-version-controlled-s3-file-uploader-in-retool",
+    "date": "2019-04-04"
+  },
+  "snowflake-resource-optimization-app": {
+    "url": "https://retool.com/blog/snowflake-resource-optimization-app",
+    "date": "2022-03-25"
+  },
+  "google-sheets-app-tutorial": {
+    "url": "https://retool.com/blog/google-sheets-app-tutorial",
+    "date": "2018-12-17"
+  },
+  "how-we-use-retool-to-manage-our-startup-credits": {
+    "url": "https://retool.com/blog/how-we-use-retool-to-manage-our-startup-credits",
+    "date": "2021-04-22"
+  },
+  "building-a-shopify-customer-and-order-dashboard-with-graphql-in-retool": {
+    "url": "https://retool.com/blog/building-a-shopify-customer-and-order-dashboard-with-graphql-in-retool",
+    "date": "2020-05-14"
+  },
+  "how-to-build-a-super-subscription-center-in-retool-using-stripe-and-sync-inc": {
+    "url": "https://retool.com/blog/how-to-build-a-super-subscription-center-in-retool-using-stripe-and-sync-inc",
+    "date": "2021-07-02"
+  },
+  "choosing-the-right-react-checkbox-component-for-your-application": {
+    "url": "https://retool.com/blog/choosing-the-right-react-checkbox-component-for-your-application",
+    "date": "2021-04-28"
+  },
+  "how-remitly-gets-to-market-faster-by-empowering-their-customer-success-team": {
+    "url": "https://retool.com/blog/how-remitly-gets-to-market-faster-by-empowering-their-customer-success-team",
+    "date": "2021-03-19"
+  },
+  "how-brex-used-retool-to-scale-10x-in-three-years": {
+    "url": "https://retool.com/blog/how-brex-used-retool-to-scale-10x-in-three-years",
+    "date": "2020-11-13"
+  },
+  "how-retool-helped-run-a-presidential-campaign": {
+    "url": "https://retool.com/blog/how-retool-helped-run-a-presidential-campaign",
+    "date": "2020-02-18"
+  },
+  "a-beginners-guide-to-the-graphql-ecosystem": {
+    "url": "https://retool.com/blog/a-beginners-guide-to-the-graphql-ecosystem",
+    "date": "2020-06-05"
+  },
+  "the-best-graphql-ides-and-their-features": {
+    "url": "https://retool.com/blog/the-best-graphql-ides-and-their-features",
+    "date": "2020-05-21"
+  },
+  "cost-benefit-analysis-of-internal-tools": {
+    "url": "https://retool.com/blog/cost-benefit-analysis-of-internal-tools",
+    "date": "2020-11-24"
+  },
+  "noble-schools-used-retool-to-support-over-12-500-students-during-a-pandemic": {
+    "url": "https://retool.com/blog/noble-schools-used-retool-to-support-over-12-500-students-during-a-pandemic",
+    "date": "2020-11-13"
+  },
+  "the-10-best-react-admin-templates": {
+    "url": "https://retool.com/blog/the-10-best-react-admin-templates",
+    "date": "2020-06-30"
+  },
+  "how-to-build-great-internal-tools-jeremy-edberg-ebay-netflix-reddit": {
+    "url": "https://retool.com/blog/how-to-build-great-internal-tools-jeremy-edberg-ebay-netflix-reddit",
+    "date": "2020-03-02"
+  },
+  "typography-for-developers": {
+    "url": "https://retool.com/blog/typography-for-developers",
+    "date": "2019-03-02"
+  },
+  "how-to-extract-data-from-a-pdf": {
+    "url": "https://retool.com/blog/how-to-extract-data-from-a-pdf",
+    "date": "2024-03-04"
+  },
+  "ai-fraud-monitoring-tool-tutorial": {
+    "url": "https://retool.com/blog/ai-fraud-monitoring-tool-tutorial",
+    "date": "2024-02-14"
+  },
+  "how-equipmentshare-is-revolutionizing-the-construction-industry-with-retool": {
+    "url": "https://retool.com/blog/how-equipmentshare-is-revolutionizing-the-construction-industry-with-retool",
+    "date": "2024-02-07"
+  },
+  "how-to-build-a-postgres-gui": {
+    "url": "https://retool.com/blog/how-to-build-a-postgres-gui",
+    "date": "2024-02-23"
+  },
+  "how-to-manage-user-permissions-in-django": {
+    "url": "https://retool.com/blog/how-to-manage-user-permissions-in-django",
+    "date": "2024-01-23"
+  },
+  "best-react-calendar-components": {
+    "url": "https://retool.com/blog/best-react-calendar-components",
+    "date": "2024-02-15"
+  },
+  "how-power-digital-automates-contract-management-with-ai-tools": {
+    "url": "https://retool.com/blog/how-power-digital-automates-contract-management-with-ai-tools",
+    "date": "2024-04-05"
+  },
+  "bishs-rv-digital-transformation-for-client-services": {
+    "url": "https://retool.com/blog/bishs-rv-digital-transformation-for-client-services",
+    "date": "2024-05-01"
+  },
+  "amazon-bedrock-and-knowledge-base-integration": {
+    "url": "https://retool.com/blog/amazon-bedrock-and-knowledge-base-integration",
+    "date": "2024-05-20"
+  },
+  "ai-filtering-on-table-component-tutorial": {
+    "url": "https://retool.com/blog/ai-filtering-on-table-component-tutorial",
+    "date": "2024-05-23"
+  },
+  "5-ways-to-immediately-improve-your-ai-models": {
+    "url": "https://retool.com/blog/5-ways-to-immediately-improve-your-ai-models",
+    "date": "2024-06-05"
+  },
+  "retool-developer-day-q2-2024": {
+    "url": "https://retool.com/blog/retool-developer-day-q2-2024",
+    "date": "2024-06-07"
+  },
+  "openai-retool-london": {
+    "url": "https://retool.com/blog/openai-retool-london",
+    "date": "2024-06-13"
+  },
+  "state-of-ai-h1-2024": {
+    "url": "https://retool.com/blog/state-of-ai-h1-2024",
+    "date": "2024-06-17"
+  },
+  "cascading-filters-retool": {
+    "url": "https://retool.com/blog/cascading-filters-retool",
+    "date": "2024-06-20"
+  },
+  "llm-strengths-weaknesses": {
+    "url": "https://retool.com/blog/llm-strengths-weaknesses",
+    "date": "2024-07-02"
+  },
+  "retrieval-augmented-generation": {
+    "url": "https://retool.com/blog/retrieval-augmented-generation",
+    "date": "2024-07-03"
+  },
+  "how-to-build-a-sql-gui": {
+    "url": "https://retool.com/blog/how-to-build-a-sql-gui",
+    "date": "2024-07-11"
+  },
+  "ai-app-tutorial": {
+    "url": "https://retool.com/blog/ai-app-tutorial",
+    "date": "2024-07-19"
+  },
+  "how-marqeta-enhanced-security-productivity": {
+    "url": "https://retool.com/blog/how-marqeta-enhanced-security-productivity",
+    "date": "2024-07-24"
+  },
+  "how-to-build-a-redis-gui": {
+    "url": "https://retool.com/blog/how-to-build-a-redis-gui",
+    "date": "2024-07-22"
+  },
+  "build-ai-apps-retool": {
+    "url": "https://retool.com/blog/build-ai-apps-retool",
+    "date": "2024-07-25"
+  },
+  "react-modal-reusable-modal-component": {
+    "url": "https://retool.com/blog/react-modal-reusable-modal-component",
+    "date": "2024-08-01"
+  },
+  "spreadsheets-vs-custom-apps": {
+    "url": "https://retool.com/blog/spreadsheets-vs-custom-apps",
+    "date": "2024-08-16"
+  },
+  "how-to-talk-to-management-about-ai": {
+    "url": "https://retool.com/blog/how-to-talk-to-management-about-ai",
+    "date": "2024-08-23"
+  },
+  "how-to-measure-developer-productivity": {
+    "url": "https://retool.com/blog/how-to-measure-developer-productivity",
+    "date": "2024-08-29"
+  },
+  "retool-developer-day-q3-2024": {
+    "url": "https://retool.com/blog/retool-developer-day-q3-2024",
+    "date": "2024-09-10"
+  },
+  "how-to-improve-developer-productivity": {
+    "url": "https://retool.com/blog/how-to-improve-developer-productivity",
+    "date": "2024-09-17"
+  },
+  "how-utmb-improved-diagnostics-ai": {
+    "url": "https://retool.com/blog/how-utmb-improved-diagnostics-ai",
+    "date": "2024-09-25"
+  },
+  "how-low-code-for-manufacturing-transforms-operations": {
+    "url": "https://retool.com/blog/how-low-code-for-manufacturing-transforms-operations",
+    "date": "2024-10-09"
+  },
+  "how-to-build-ai-spam-filter": {
+    "url": "https://retool.com/blog/how-to-build-ai-spam-filter",
+    "date": "2024-10-18"
+  },
+  "arkansas-federal-credit-union-story": {
+    "url": "https://retool.com/blog/arkansas-federal-credit-union-story",
+    "date": "2024-10-22"
+  },
+  "how-sage-built-digital-mortgage-company": {
+    "url": "https://retool.com/blog/how-sage-built-digital-mortgage-company",
+    "date": "2024-11-05"
+  },
+  "how-to-build-ai-app-write-outreach-emails": {
+    "url": "https://retool.com/blog/how-to-build-ai-app-write-outreach-emails",
+    "date": "2024-10-31"
+  },
+  "how-to-build-a-customer-portal": {
+    "url": "https://retool.com/blog/how-to-build-a-customer-portal",
+    "date": "2024-11-20"
+  },
+  "software-design-best-practices": {
+    "url": "https://retool.com/blog/software-design-best-practices",
+    "date": "2024-12-03"
+  },
+  "how-zeus-upgraded-manufacturing-data-systems": {
+    "url": "https://retool.com/blog/how-zeus-upgraded-manufacturing-data-systems",
+    "date": "2024-11-22"
+  },
+  "artificial-intelligence-automation": {
+    "url": "https://retool.com/blog/artificial-intelligence-automation",
+    "date": "2025-01-30"
+  },
+  "weavy-retool-hackathon": {
+    "url": "https://retool.com/blog/weavy-retool-hackathon",
+    "date": "2025-02-05"
+  },
+  "agentic-ai-workflows": {
+    "url": "https://retool.com/blog/agentic-ai-workflows",
+    "date": "2025-03-05"
+  },
+  "frontend-dilemma": {
+    "url": "https://retool.com/blog/frontend-dilemma",
+    "date": "2025-03-06"
+  },
+  "retool-explainer": {
+    "url": "https://retool.com/blog/retool-explainer",
+    "date": "2025-03-28"
+  },
+  "what-is-vibe-coding": {
+    "url": "https://retool.com/blog/what-is-vibe-coding",
+    "date": "2025-04-10"
+  },
+  "what-is-model-context-protocol": {
+    "url": "https://retool.com/blog/what-is-model-context-protocol",
+    "date": "2025-05-06"
+  },
+  "what-to-build-when-scaling-with-retool": {
+    "url": "https://retool.com/blog/what-to-build-when-scaling-with-retool",
+    "date": "2025-06-04"
+  },
+  "build-vs-buy-guide-for-internal-tools": {
+    "url": "https://retool.com/blog/build-vs-buy-guide-for-internal-tools",
+    "date": "2025-06-05"
+  },
+  "ai-agent-use-cases": {
+    "url": "https://retool.com/blog/ai-agent-use-cases",
+    "date": "2025-06-17"
+  },
+  "ai-ready-data": {
+    "url": "https://retool.com/blog/ai-ready-data",
+    "date": "2025-07-17"
+  },
+  "how-to-use-mcp-in-retool": {
+    "url": "https://retool.com/blog/how-to-use-mcp-in-retool",
+    "date": "2025-07-21"
+  },
+  "how-we-built-retoolgpt": {
+    "url": "https://retool.com/blog/how-we-built-retoolgpt",
+    "date": "2025-08-05"
+  },
+  "build-vs-buy-ai-agents": {
+    "url": "https://retool.com/blog/build-vs-buy-ai-agents",
+    "date": "2025-08-20"
+  },
+  "what-are-ai-agents": {
+    "url": "https://retool.com/blog/what-are-ai-agents",
+    "date": "2025-09-11"
+  },
+  "build-agent-with-prompts": {
+    "url": "https://retool.com/blog/build-agent-with-prompts",
+    "date": "2025-10-02"
+  },
+  "holiday-shipping-spree": {
+    "url": "https://retool.com/blog/holiday-shipping-spree",
+    "date": "2025-12-08"
+  }
+}
