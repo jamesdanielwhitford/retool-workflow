@@ -1,0 +1,5 @@
+
+
+<div class="grid-post-center md:grid-border-x h-fit" data-index="5"><div class="px-[var(--grid-space)]"><p class="text-blog-body-tiempos text-surface-text-base mb-4" id="7d8f3ae45c10">Once you’re set up with a Retool account, start building by adding whichever data source you want to use to Retool. Navigate to your dashboard and use either UI components or Workflows. In this example, we’ll use <a class="font-medium blog-link" target="_blank" rel="noopener noreferrer" data-zone="null" href="https://docs.retool.com/ai/concepts/vectors">Retool Vectors</a>, where you can use a Retool-managed or third-party <a class="font-medium blog-link" target="_blank" rel="noopener noreferrer" data-zone="null" href="https://retool.com/blog/choosing-a-vector-database">vector database</a> to build a Q&amp;A chatbot with your own data.</p></div></div>
+
+<div class="grid-post-center h-10 grid-border-x" aria-hidden="true"></div>
